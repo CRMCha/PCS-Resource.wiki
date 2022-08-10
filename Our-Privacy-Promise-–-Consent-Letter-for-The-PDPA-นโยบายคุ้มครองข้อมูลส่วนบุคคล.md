@@ -1,3 +1,4 @@
+![header2](https://user-images.githubusercontent.com/17588388/183827710-d889cb98-f08f-4efe-a6e7-c78bb60605f9.jpg)
 ![header](https://user-images.githubusercontent.com/17588388/183647132-8b1fc315-34cd-4920-b6cc-0bdd92d4f00f.jpg)
 
 เรื่อง Our Privacy Promise – Consent Letter for The PDPA นโยบายคุ้มครองข้อมูลส่วนบุคคล เรียน XXX
@@ -28,6 +29,7 @@ Sincerely yours,
 
 PCS Security and Facility Services Limited
 ![footer](https://user-images.githubusercontent.com/17588388/183647104-e0c3db2a-3230-4138-88e6-f2d475e30ba5.jpg)
+![footer2](https://user-images.githubusercontent.com/17588388/183827742-7e71c920-9ba1-42e9-bd5f-f17644d1d3bd.jpg)
 [Consent Form ENG.pdf](https://github.com/CRMCha/PCS-Resource/files/9290341/Consent.Form.ENG.pdf)
 [Consent Form TH.pdf](https://github.com/CRMCha/PCS-Resource/files/9290343/Consent.Form.TH.pdf)
 
