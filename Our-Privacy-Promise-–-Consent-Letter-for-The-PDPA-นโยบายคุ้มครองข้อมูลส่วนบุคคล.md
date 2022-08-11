@@ -32,4 +32,5 @@ PCS Security and Facility Services Limited
 ![footer2](https://user-images.githubusercontent.com/17588388/183827742-7e71c920-9ba1-42e9-bd5f-f17644d1d3bd.jpg)
 [Consent Form ENG.pdf](https://github.com/CRMCha/PCS-Resource/files/9290341/Consent.Form.ENG.pdf)
 [Consent Form TH.pdf](https://github.com/CRMCha/PCS-Resource/files/9290343/Consent.Form.TH.pdf)
+![PDPA_Template_BKK_P2](https://user-images.githubusercontent.com/17588388/184119518-ea8748b0-2e1c-48dd-aa91-2d54aec80af6.jpg)
 
