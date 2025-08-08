@@ -3,6 +3,5 @@
 <img width="704" alt="Screen Shot 2566-07-05 at 23 10 41" src="https://github.com/CRMCha/PCS-Resource/assets/111503096/0db0fd70-cf47-4c86-80d0-cd0f07362990">
 <img src="https://github.com/user-attachments/assets/596254ac-b69b-4673-a781-0677794bdcba" width="704">
 
-![one_bangkok_mitsukoshi](https://github.com/user-attachments/assets/9140cb4d-7958-4034-9d1b-27600ffdae59)
 
-<img width="2112" height="846" alt="OBMK" src="https://github.com/user-attachments/assets/43acbe87-5a67-4608-ad02-cc77ba20b43f" />
+<img width="1664" height="666" alt="OBMK" src="https://github.com/user-attachments/assets/467ddcd3-05e1-49b0-85b9-ae6e3d1753be" />
